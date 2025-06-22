@@ -6,5 +6,7 @@ To insert the data :-  ESC then i
 To save the data:- ESC then w
 To Exit :- ESC then Shift + : with q
 we can also use ESC then Shift + : with wq
- 
+To delete the line : ESC + dd 
 ![image](https://github.com/user-attachments/assets/203f5735-4538-4ed6-9a6f-fbace1cbd1e3)
+![image](https://github.com/user-attachments/assets/e2eb4886-3060-4627-b818-5cca009bf4bc)
+
